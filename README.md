@@ -4,7 +4,6 @@
 This project demonstrates a full machine learning workflow — from data to a working web API — as part of the Examinerande Uppgift: Maskininlärningsprojekt från Data till Web-API.
 The model predicts the selling price of a used car based on details like mileage, year, fuel type, and transmission.
 
-──────────────────────────────
 🧩 Project Structure
 car_price_project/
 ├─ data/
@@ -19,7 +18,6 @@ car_price_project/
 ├─ requirements.txt
 └─ README.txt
 
-──────────────────────────────
 🧠 Phases
 
 Fas 1 – Datainsamling & Urval
@@ -59,7 +57,6 @@ Fas 4 – API-utveckling
 • Example output:
 {"predicted_price_lakh": 798022.21}
 
-──────────────────────────────
 🧪 How to Run Locally
 
 1. Clone this repo
@@ -73,7 +70,6 @@ Fas 4 – API-utveckling
    Method: POST
    Body → Raw → JSON
 
-──────────────────────────────
 📈 Notes
 • Date: October 2025
 • Course: Maskininlärning – Examinerande Uppgift
